@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Todo app</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <div class="page light">
+
+    <div class="background mobile"></div>
+    <div class="background desktop"></div>
+
+    <div class="container">
+      <div class="header">
+        <h1>TODO</h1>
+        <span class="mode-toggle"></span>
+      </div>
+
+      <div class="task task-form">
+        <div class="check adding"></div>
+        <input type="search" class="todo" placeholder="Create a new todo..">
+      </div>
+
+      <div class="tasks-box"></div>
+
+      <div class="options">
+        <div class="tasks-left">
+          <span></span>
+          items left
+        </div>
+        <div class="filter">
+          <span id="all" class="active">All</span>
+          <span id="active">Active</span>
+          <span id="complete">Complete</span>
+        </div>
+        <div class="clear">Clear Complete</div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <script src="./main.js"></script>
+
+</body>
+
+</html>
